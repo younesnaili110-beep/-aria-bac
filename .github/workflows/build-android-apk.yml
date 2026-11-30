@@ -1,6 +1,8 @@
 name: Build ARIA Android APK
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

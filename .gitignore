@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+aria_all.db
+aria_all.db-shm
+aria_all.db-wal
+android-app/.gradle/
+android-app/local.properties
+android-app/app/build/
+android-app/build/
+
